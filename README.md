@@ -1,6 +1,6 @@
 # Hi there, I'm Hugues! 👋
 
-![Hugues Bomokin: IT & Cloud Specialist, Flutter dev, AI Agent Builder](./banner.png)
+![Hugues Bomokin: IT & Cloud Specialist, Flutter dev, AI Agent Builder](./banner_1.png)
 
 ## About Me 🚀
 
